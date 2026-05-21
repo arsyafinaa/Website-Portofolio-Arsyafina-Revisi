@@ -1,0 +1,101 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #f1f1f1;
+    color: #222;
+    line-height: 1.9;
+    padding: 50px 20px;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    padding: 60px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* =========================
+   TITLE
+========================= */
+
+h1{
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 50px;
+    font-weight: 600;
+    color: #111;
+}
+
+/* =========================
+   PARAGRAPH
+========================= */
+
+p{
+    font-size: 16px;
+    text-align: justify;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 768px){
+
+    .container{
+        padding: 35px 25px;
+    }
+
+    h1{
+        font-size: 22px;
+        margin-bottom: 35px;
+    }
+
+    p{
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+}
+
+@media(max-width: 480px){
+
+    body{
+        padding: 20px 10px;
+    }
+
+    .container{
+        padding: 25px 18px;
+    }
+
+    h1{
+        font-size: 18px;
+    }
+
+    p{
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+}
